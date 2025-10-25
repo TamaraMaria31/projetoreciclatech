@@ -1,0 +1,495 @@
+/* Variáveis de Cor (Baseado na imagem) */
+:root {
+    --cor-principal: #00A878; /* Verde da Reciclagem/Botões */
+    --cor-texto: #333;
+    --cor-fundo-claro: #F9F9F9;
+    --cor-fundo-escuro: #1E2832; /* Azul escuro do rodapé */
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Substitua pela fonte que você usar */
+    color: var(--cor-texto);
+}
+
+body {
+    background-color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%; /* Largura padrão para o conteúdo central */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* Frame 34 */
+
+/* Auto layout */
+.frame {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px;
+gap: 329px;
+
+position: absolute;
+width: 116px;
+height: 10px;
+left: 37px;
+top: 31px;
+
+}
+
+/* ======================== */
+/* 1. CABEÇALHO */
+/* ======================== */
+.header {
+    background-color: white;
+    border-bottom: 1px solid #EEE;
+    padding: 15px 0;
+    height: 60px;
+    width: 1106px;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1106px;
+    height: 60px;
+}
+
+.logo {
+    width: 25px;
+    height: 48px;
+    display: flex;
+    font-family:  'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    padding-bottom: NONE;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: rgba(31, 41, 55, 1);
+    top: 31px;
+    left: 37px;
+
+
+}
+
+.nav-menu a {
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.95em;
+}
+
+.button {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+/* ======================== */
+/* BOTÕES GERAIS */
+/* ======================== */
+/* --- AJUSTES FINOS PARA AS PROPORÇÕES DA ÚLTIMA IMAGEM --- */
+
+/* Estilo para o botão Doar (Sólido, maior) */
+.btn-role-doar {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 16px 30px; /* Altura menor que a anterior, mais larga */
+    border-radius: 6px; /* Borda um pouco menos arredondada */
+    font-size: 1.3em; /* Fonte menor */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    box-shadow: none; /* Removendo a sombra para focar no preenchimento sólido */
+}
+
+/* Estilo para o botão Adquirir (Contornado, menor) */
+.btn-role-adquirir {
+    background-color: white;
+    color: var(--cor-principal);
+    border: 2px solid #6495ED; /* Usando um tom de azul mais claro como no exemplo */
+    padding: 14px 28px; /* Menor que o botão de doar, conforme a imagem */
+    border-radius: 6px;
+    font-size: 1.2em; /* Fonte menor */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo para o ícone dentro dos botões de papel */
+.btn-role-doar .icon-gift {
+    font-size: 1.2em;
+    margin-left: 10px; /* Ícone à direita, como no exemplo */
+    margin-right: 0;
+}
+
+.btn-role-adquirir .icon-heart {
+    font-size: 1.1em;
+    margin-left: 8px; /* Ícone à direita, menor */
+    margin-right: 0;
+    background-color: #E0E9FF; /* Fundo azul claro do círculo */
+    color: #5078FF;
+    border-radius: 50%;
+    padding: 3px 4px; /* Pequeno padding para o círculo do coração */
+}
+/* ======================== */
+/* 2. SEÇÃO PRINCIPAL (HERO) */
+/* ======================== */
+.hero {
+    padding: 80px 0 30px 0;
+    text-align: left;
+}
+
+.hero-content {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 55%;
+}
+
+.hero-text h1 {
+    font-size: 3.2em;
+    margin-bottom: 15px;
+    line-height: 1.1;
+    color: #111;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    width: 410px;
+    height: 424px;
+    top: 182px;
+    left: 752.56px;
+    opacity: 1;
+    flex: 1;
+    max-width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    /* Placeholder para a imagem */
+    background-color: #E0E0E0; 
+    border-radius: 10px;
+}
+
+.hero-actions a {
+    display: inline-block;
+}
+
+/* Barra de Métricas */
+.stats-bar {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+    border-top: 1px solid #EEE;
+    margin-top: 40px;
+}
+
+.stats-bar div {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5em;
+    font-weight: bold;
+    color: var(--cor-principal);
+}
+.stats-bar p {
+    margin-top: 5px;
+    color: #555;
+}
+
+
+/* ======================== */
+/* GERAL DAS SEÇÕES DE CONTEÚDO */
+/* ======================== */
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 50px;
+    color: #666;
+}
+
+/* ======================== */
+/* 3. COMO FUNCIONA - ATUALIZADO */
+/* ======================== */
+.como-funciona {
+    padding: 80px 0;
+}
+
+.process-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* Espaço entre os dois cards */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.step-card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 12px;
+    min-height: 450px; /* Para garantir altura consistente */
+}
+
+/* Estilos Específicos do Card Doador (Verde) */
+.doador-card {
+    background-color: #E6FFF1; /* Fundo verde claro */
+    border: 1px solid var(--cor-principal);
+}
+
+/* Estilos Específicos do Card Adquirente (Azul Claro) */
+.adquirente-card {
+    background-color: #E8F0FF; /* Fundo azul claro */
+    border: 1px solid #B0C4FF; /* Borda azul suave */
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.icon-bg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    /* Cor padrão para o ícone do doador (será sobrescrito) */
+    background-color: rgba(0, 168, 120, 0.2); 
+    color: var(--cor-principal);
+}
+.adquirente-card .icon-bg {
+    background-color: rgba(80, 120, 255, 0.2); /* Azul para adquirente */
+    color: #5078FF;
+}
+
+.card-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+}
+
+.card-intro {
+    font-size: 0.95em;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos dos Passos (1, 2, 3) */
+.step-item {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--cor-principal); /* Cor padrão para o número do doador */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1em;
+    flex-shrink: 0; /* Impede que encolha */
+    margin-right: 15px;
+}
+
+.adquirente-card .step-number {
+    background-color: #5078FF; /* Cor azul para o número do adquirente */
+}
+
+.step-item div { /* O container de H4 e P */
+    flex-grow: 1;
+}
+
+.step-item h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.step-item p {
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* ======================== */
+/* 4. PRODUTOS DISPONÍVEIS */
+/* ======================== */
+.produtos {
+    text-align: center;
+}
+
+.product-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #EEE;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    background-color: #EFEFEF;
+    border-radius: 5px;
+}
+
+.card h4 {
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+/* ======================== */
+/* 5. DEPOIMENTOS */
+/* ======================== */
+.depoimentos {
+    background-color: var(--cor-fundo-claro);
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    
+}
+
+.testimonial-box {
+    background-color: white;
+    border: 1px solid #DDD;
+    border-radius: 8px;
+    padding: 25px;
+    flex: 1;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.testimonial-box p:first-of-type {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: rgb(0, 0, 0); /* Simplificação das estrelas */
+    font: 1em arial;
+}
+
+.testimonial-box p:nth-of-type(2) {
+    font-style: italic;
+    color: #555;
+}
+.testimonial-box p:last-of-type {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #888;
+}
+
+/* ======================== */
+/* 6. CTA FINAL */
+/* ======================== */
+.cta-final {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.cta-final h2 {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+}
+.cta-final p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+.cta-actions a {
+    display: inline-block;
+}
+
+
+/* ======================== */
+/* 7. RODAPÉ */
+/* ======================== */
+.footer {
+    background-color: var(--cor-fundo-escuro);
+    color: white;
+    padding: 40px 0 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.1;
+    display: flex;
+}
+
+.footer-col a {
+    display: block;
+    color: #BBB;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+.footer-col a:hover {
+    color: var(--cor-principal);
+}
+
+.footer-col p {
+    color: #AAA;
+    font-size: 0.9em;
+}
